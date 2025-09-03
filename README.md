@@ -1,0 +1,1 @@
+# 10-sinif-fizik-tam-izleme-kitabi-2025-32
